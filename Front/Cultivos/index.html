@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Agregar Cultivos</h1>
+        <div>
+            <form id="form">
+                <label for="Fecha">Fecha</label>
+                <input type="date" name="Fecha">
+                <br>
+                <label for="Insumos">Insumos</label>
+                <select name="Insumos" id="">
+                    <option value="1">Veneno</option>
+                    <option value="2">Pesticida</option>
+                </select>
+                <br>
+                <label for="Cantidades">Cantidades</label>
+                <input type="number" name="Cantidades">
+                <br>
+                <label for="Ubicacion">Ubicacion</label>
+                <input type="text" name="Ubicacion">
+                <br>
+                <br>
+                <button type="submit">Ingresar</button>
+            </form>
+        <div>
+            <button onclick="VerCultivos()">Ver mis Cultivos</button>
+            <ul id="ul"></ul>
+        </div>
+        <div>
+            <h2>Ingresa la fecha que desea consultar</h2>
+            <input type="text" id="CultivoId" placeholder="Ingrese la fecha">
+            <button onclick="VerCultivo()">Buscar</button>
+            <button onclick="Eliminar()">Eliminar</button>
+            <p id="ListaCultivos"></p>
+        </div>
+    <script src="main.js"></script>
+</body>
+</html>

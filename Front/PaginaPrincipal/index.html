@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Pagina principal</h1>
+    <div class="Bienvenido">
+        <p id="p"></p>
+    </div>
+
+    <div class="Div1">
+        <h1>Agregar Colaborador</h1>
+        <form id="form">
+            <label for="Nombre">Nombre</label>
+            <input type="text" name="Nombre">
+            <br>
+            <label for="Identificacion">Identificacion</label>
+            <input type="text" name="Identificacion">
+            <br>
+            <label for="Cargo">Cargo</label>
+            <input type="text" name="Cargo">
+            <br>
+            <label for="Telefono">Telefono</label>
+            <input type="text" name="Telefono">
+            <br>
+            <br>
+            <button type="submit">Ingresar</button>
+        </form>
+        <div>
+            <button onclick="VerColaboradores()">Ver mis colaboradores</button>
+            <ul id="ul"></ul>
+        </div>
+        <div>
+            <h2>Ingresa la identificacion de quien deseas consultar</h2>
+            <input type="text" id="ColaboradorID" placeholder="Ingrese identificacion">
+            <button onclick="VerColaborador()">Buscar</button>
+            <button onclick="Eliminar()">Eliminar</button>
+            <p id="listaColaborador"></p>
+        </div>
+
+        <div>
+            <h3>Ir a agregar maquinaria</h3>
+            <button onclick="Herramienta()">Agregar maquinaria</button>
+        </div>
+        <div>
+            <h3>Ir a agregar Cultivos</h3>
+            <button onclick="Cultivos()">Agregar Cultivos</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

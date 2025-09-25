@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Agregar maquina</h1>
+        <div>
+            <form id="form">
+                <label for="Referencia">Referencia</label>
+                <input type="text" name="Referencia">
+                <br>
+                <label for="Estado">Estado</label>
+                <select name="Estado" id="">
+                    <option value="Nuevo">Nuevo</option>
+                    <option value="Usado">Usado</option>
+                </select>
+                <br>
+                <label for="FechaCompra">Fecha de compra</label>
+                <input type="date" name="FechaCompra">
+                <br>
+                <br>
+                <button type="submit">Ingresar</button>
+            </form>
+        <div>
+            <button onclick="VerMaquinarias()">Ver mis Maquinarias</button>
+            <ul id="ul"></ul>
+        </div>
+        <div>
+            <h2>Ingresa la referencia que desea consultar</h2>
+            <input type="text" id="MaquinariaID" placeholder="Ingrese numero de referencia">
+            <button onclick="VerMaquinaria()">Buscar</button>
+            <button onclick="Eliminar()">Eliminar</button>
+            <p id="ListaMaquinaria"></p>
+        </div>
+    <script src="main.js"></script>
+</body>
+</html>
